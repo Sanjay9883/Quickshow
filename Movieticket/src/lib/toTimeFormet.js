@@ -1,0 +1,11 @@
+import React from 'react'
+
+export default function toTimeFormet(timeString) {
+  const date = new Date(`${timeString}`);
+  return date.toLocaleTimeString("en-US", {
+    hour: "numeric",
+    minute: "2-digit",
+    hour12: true,
+  }
+  )
+}
